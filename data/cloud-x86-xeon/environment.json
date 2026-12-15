@@ -1,0 +1,16 @@
+{
+  "timestamp_utc": "2026-12-15T19:41:21+00:00",
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+  "cores": 2,
+  "machine": "x86_64",
+  "os": "Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "openssl": "OpenSSL 3.5.9 29 Sep 2026",
+  "cryptography": "50.0.1",
+  "sample_sizes": {
+    "token_ops": 2000,
+    "handshakes_per_round": 200,
+    "pep_requests_target_per_round": 2000,
+    "rounds": 5
+  }
+}

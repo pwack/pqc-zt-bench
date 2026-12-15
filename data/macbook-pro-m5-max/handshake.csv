@@ -1,0 +1,8 @@
+profile,group,sig,leaf_cert_der_bytes,intermediate_cert_der_bytes,client_hello_bytes,server_flight_bytes,client_auth_flight_bytes,total_handshake_bytes,server_flight_exceeds_initcwnd,client_flight_exceeds_initcwnd,server_cpu_median_us,server_cpu_round_min_us,server_cpu_round_max_us,server_cpu_p95_us,client_cpu_median_us,client_cpu_p95_us,server_handshakes_per_sec_one_core,rounds
+Classical (X25519 + ECDSA-P256),X25519,ECDSA-P256,402,324,235,1176,946,2358,False,False,194.1,192.4,200.4,215.0,196.3,217.4,5153,5
+Classical (X25519 + RSA-2048),X25519,RSA-2048,797,721,235,2154,1924,4313,False,False,440.6,437.5,451.8,490.8,442.7,478.4,2269,5
+Hybrid KEX (X25519MLKEM768 + ECDSA-P256),X25519MLKEM768,ECDSA-P256,401,324,1411,2264,946,4621,False,False,215.2,213.2,216.8,233.0,226.8,249.1,4647,5
+Hybrid KEX + PQC auth (X25519MLKEM768 + ML-DSA-65),X25519MLKEM768,ML-DSA-65,5526,5450,1411,15753,14435,31599,True,False,651.5,620.6,659.0,1281.4,643.7,1435.8,1535,5
+PQC level 2 (ML-KEM-768 + ML-DSA-44),MLKEM768,ML-DSA-44,3997,3921,1379,11774,10488,23641,False,False,423.0,403.5,453.1,845.2,436.1,828.5,2364,5
+PQC level 3 (ML-KEM-768 + ML-DSA-65),MLKEM768,ML-DSA-65,5526,5450,1379,15721,14435,31535,True,False,608.8,577.7,630.9,1249.8,630.9,1261.0,1643,5
+PQC level 5 (ML-KEM-1024 + ML-DSA-87),MLKEM1024,ML-DSA-87,7484,7408,1763,21435,19669,42867,True,True,817.2,757.6,850.2,1597.4,838.7,1485.1,1224,5

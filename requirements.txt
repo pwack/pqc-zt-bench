@@ -1,0 +1,4 @@
+# Needs a Python linked against OpenSSL 3.5 or newer (python3 -c "import ssl; print(ssl.OPENSSL_VERSION)")
+# and a cryptography release that exposes ML-DSA and ML-KEM. Developed with cryptography 50.0.1.
+cryptography>=50.0.1
+matplotlib>=3.8

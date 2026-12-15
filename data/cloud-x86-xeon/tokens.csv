@@ -1,0 +1,8 @@
+alg,family,nist_level,public_key_spki_bytes,signature_bytes,token_bytes,keygen_median_us,sign_median_us,sign_p95_us,verify_median_us,verify_p95_us,verify_round_min_us,verify_round_max_us,verifies_per_sec_one_core,signs_per_sec_one_core,rounds
+ECDSA-P256,classical,0,91,64,781,11.1,29.8,45.4,68.9,90.7,68.5,101.3,14510,33512,5
+Ed25519,classical,0,44,64,781,26.3,35.5,50.2,91.6,113.2,91.5,124.5,10916,28169,5
+RSA-2048,classical,0,294,256,1037,31628.8,288.7,317.9,24.4,31.6,24.2,33.5,41034,3464,5
+RSA-3072,classical,0,422,384,1207,111838.2,833.1,1310.7,41.7,61.1,41.4,61.7,23981,1200,5
+ML-DSA-44,pqc,2,1334,2420,3927,79.6,356.6,1066.1,97.6,121.9,97.4,160.9,10250,2804,5
+ML-DSA-65,pqc,3,1974,3309,5112,145.6,599.0,1734.0,146.2,173.1,146.1,193.2,6839,1669,5
+ML-DSA-87,pqc,5,2614,4627,6870,201.5,714.9,1975.7,226.2,254.1,225.9,237.4,4420,1399,5

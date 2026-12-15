@@ -1,0 +1,16 @@
+{
+  "timestamp_utc": "2026-12-15T20:01:42+00:00",
+  "cpu": "aarch64",
+  "cores": 4,
+  "machine": "aarch64",
+  "os": "Linux-6.8.0-149-generic-aarch64-with-glibc2.35",
+  "python": "3.13.18",
+  "openssl": "OpenSSL 3.5.9 29 Sep 2026",
+  "cryptography": "51.0.1",
+  "sample_sizes": {
+    "token_ops": 2000,
+    "handshakes_per_round": 200,
+    "pep_requests_target_per_round": 2000,
+    "rounds": 5
+  }
+}

@@ -1,0 +1,5 @@
+alg,family,client_share_bytes,server_share_bytes,keygen_median_us,server_op_median_us,client_finish_median_us
+X25519,classical,32,32,26.03,54.71,28.62
+ECDH-P256,classical,65,65,11.0,69.15,52.88
+ML-KEM-768,pqc,1184,1088,72.16,17.1,26.29
+ML-KEM-1024,pqc,1568,1568,101.87,22.66,34.79
